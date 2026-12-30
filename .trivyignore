@@ -1,0 +1,2 @@
+# accept root for now; plan: switch to nginxinc/nginx-unprivileged:alpine
+DS-0002
